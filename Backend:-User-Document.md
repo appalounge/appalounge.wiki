@@ -1,0 +1,1 @@
+The 'User' document will be structured in the follow way:
